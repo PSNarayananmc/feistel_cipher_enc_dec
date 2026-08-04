@@ -1,0 +1,6 @@
+LTspice 26.0.2 for Windows
+Circuit: D:\Users\User\AppData\Local\Programs\ADI\LTspice\fiestel.net
+Start Time: Sun Aug  2 23:33:31 2026
+D:\Users\User\AppData\Local\Programs\ADI\LTspice\fiestel.net(5): Number of nodes (8) does not match number of pins (7) of sub-circuit "xor_fn".
+X§X1 NC_01 NC_02 MP_03 NC_04 NC_05 NC_06 NC_07 NC_08 XOR_FN
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
